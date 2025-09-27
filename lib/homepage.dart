@@ -15,7 +15,7 @@ import 'pages/settings_page.dart';
 class ChatHomePage extends StatelessWidget {
   const ChatHomePage({super.key});
 
-  // Top status + app bar
+  
   Widget _buildTopBar() {
     return Column(
       children: [
@@ -52,7 +52,7 @@ class ChatHomePage extends StatelessWidget {
     );
   }
 
-  // NFC Tap Icon (custom stacked)
+  
   Widget nfcTapIcon() {
     return Stack(
       alignment: Alignment.center,
@@ -66,49 +66,49 @@ class ChatHomePage extends StatelessWidget {
     );
   }
 
-  // Navigation handler
+  
   void _navigateTo(BuildContext context, int index) {
     switch (index) {
-      case 0: // Profile
+      case 0: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => ProfilePage()));
         break;
-      case 1: // Add
+      case 1: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => AddPeoplePage()));
         break;
-      case 2: // Chat (open a default chat)
+      case 2: 
         Navigator.push(
           context,
           MaterialPageRoute(builder: (_) => ChatPage(friendName: "Chat", avatarUrl: "")),
         );
         break;
-      case 3: // Group
+      case 3: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => GroupPage()));
         break;
-      case 4: // Family
+      case 4: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => FamilyPage()));
         break;
-      case 5: // Wi-Fi
+      case 5: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => WifiPage()));
         break;
-      case 6: // NFC
+      case 6: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => NFCPage()));
         break;
-      case 7: // QR Code
+      case 7: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => QRCodePage()));
         break;
-      case 8: // Block
+      case 8: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => BlockPage()));
         break;
-      case 9: // Share
+      case 9: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => SharePage()));
         break;
-      case 10: // Account Delete
+      case 10: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => AccountDeletePage()));
         break;
-      case 11: // Settings
+      case 11: 
         Navigator.push(context, MaterialPageRoute(builder: (_) => SettingsPage()));
         break;
-      case 12: // Logout
+      case 12: 
         showDialog(
           context: context,
           builder: (_) => AlertDialog(
@@ -133,14 +133,14 @@ class ChatHomePage extends StatelessWidget {
     }
   }
 
-  // Sidebar with icons
+  
   Widget _buildSidebar(BuildContext context) {
     final icons = [
       Icons.account_circle,
       Icons.add_circle,
       Icons.chat,
       Icons.group,
-      Icons.groups, // Family
+      Icons.groups, 
       Icons.wifi,
       nfcTapIcon(),
       Icons.qr_code,
@@ -175,7 +175,7 @@ class ChatHomePage extends StatelessWidget {
     );
   }
 
-  // Chat list
+  
   Widget _buildChatList(BuildContext context) {
     final chats = [
       {"name": "Person 1", "time": "1:23 PM", "avatar": "https://i.pravatar.cc/100?img=1"},
